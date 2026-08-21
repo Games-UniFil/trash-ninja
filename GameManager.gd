@@ -1,7 +1,4 @@
 extends Node
-## AUTOLOAD (Singleton). Gerencia pontuação, vidas e estado do jogo.
-## Configure em: Project > Project Settings > Autoload
-## Nome: GameManager  |  Caminho: res://GameManager.gd
 
 signal score_changed(new_score: int)
 signal lives_changed(new_lives: int)
