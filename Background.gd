@@ -30,8 +30,6 @@ func _apply_stage(stage: int) -> void:
 	var tex: Texture2D = stage_textures[stage]
 	texture = tex
 
-	# calcula a escala pra imagem cobrir a tela inteira (igual "keep aspect covered"),
-	# não importa a resolução/proporção de cada arte.
 	var tex_size: Vector2 = tex.get_size()
 	var s: float = max(viewport_size.x / tex_size.x, viewport_size.y / tex_size.y)
 	scale = Vector2(s, s)
