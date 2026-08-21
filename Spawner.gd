@@ -1,7 +1,7 @@
 extends Node2D
 
 @export var lane_positions: Array[float] = [150.0, 300.0, 450.0]
-@export var trash_scene: PackedScene  # arraste o TrashItem.tscn aqui no editor
+@export var trash_scene: PackedScene
 @export var spawn_x: float = 900.0
 
 @export var min_spawn_time: float = 0.6
