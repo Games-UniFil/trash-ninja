@@ -40,8 +40,6 @@ func _handle_lane_input() -> void:
 
 
 func _handle_bin_toggle() -> void:
-	# Precisa criar essa ação no Input Map (Project > Project Settings > Input Map)
-	# Sugestão: tecla Espaço
 	if Input.is_action_just_pressed("toggle_bin"):
 		current_bin_type = "organico" if current_bin_type == "reciclavel" else "reciclavel"
 		_update_bin_visual()
