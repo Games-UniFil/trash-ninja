@@ -1,6 +1,4 @@
 extends Area2D
-## Script de um item de lixo individual.
-## Se move da direita para a esquerda até sair da tela ou ser coletado.
 
 @export var trash_type: String = "reciclavel"  # "reciclavel" ou "organico"
 @export var speed: float = 300.0
@@ -8,8 +6,6 @@ extends Area2D
 @onready var sprite: Sprite2D = $Sprite2D
 @onready var label: Label = get_node_or_null("Label")  # opcional, ex: "🍌" ou "🥫"
 
-# Sprites possíveis para lixo reciclável. Ao spawnar, uma delas é sorteada
-# aleatoriamente. Pode arrastar mais imagens aqui no Inspector se quiser.
 @export var reciclavel_textures: Array[Texture2D] = [
 	preload("res://sprites/garrafa.png"),
 	preload("res://sprites/latas.png"),
@@ -55,8 +51,6 @@ func _setup_visual() -> void:
 
 
 func _fit_sprite_to_size(target_pixels: float, tex: Texture2D) -> void:
-	# garante que todas as sprites de lixo apareçam com tamanho parecido na tela,
-	# não importa a resolução original de cada imagem.
 	var largest_side = max(tex.get_width(), tex.get_height())
 	var s = target_pixels / largest_side
 	sprite.scale = Vector2(s, s)
