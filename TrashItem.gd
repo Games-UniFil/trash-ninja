@@ -25,7 +25,6 @@ func _ready() -> void:
 
 func _setup_visual() -> void:
 	if trash_type == "reciclavel" and reciclavel_textures.size() > 0:
-		# sorteia uma sprite (garrafa ou latas) e usa a cor original da arte
 		var tex: Texture2D = reciclavel_textures[randi() % reciclavel_textures.size()]
 		sprite.texture = tex
 		sprite.modulate = Color.WHITE
@@ -58,7 +57,6 @@ func _fit_sprite_to_size(target_pixels: float, tex: Texture2D) -> void:
 func _process(delta: float) -> void:
 	position.x -= speed * delta
 	if position.x < -100:
-		# Saiu da tela sem ser coletado: perde vida.
 		GameManager.lose_life()
 		queue_free()
 
