@@ -1,5 +1,4 @@
 extends CanvasLayer
-## HUD simples: mostra pontuação e vidas, e uma tela de Game Over.
 
 @onready var score_label: Label = $ScoreLabel
 @onready var lives_label: Label = $LivesLabel
