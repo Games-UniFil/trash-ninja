@@ -1,7 +1,4 @@
 extends Area2D
-## Script do Ninja (jogador).
-## O ninja fica fixo no eixo X e troca entre 3 "pistas" no eixo Y.
-## Ele também alterna o tipo de lixeira que está carregando.
 
 # Posições Y das 3 pistas (ajuste conforme o tamanho da sua tela)
 @export var lane_positions: Array[float] = [150.0, 300.0, 450.0]
@@ -15,8 +12,6 @@ var is_dead: bool = false
 @onready var bin_sprite: Sprite2D = $BinSprite
 @onready var bin_label: Label = get_node_or_null("BinLabel")  # opcional
 
-# Texturas da lixeira que o ninja carrega. Pode trocar por arte própria
-# arrastando outro arquivo no Inspector (campos exportados abaixo).
 @export var bin_texture_reciclavel: Texture2D = preload("res://sprites/bin_reciclavel.png")
 @export var bin_texture_organico: Texture2D = preload("res://sprites/bin_organico.png")
 
@@ -76,8 +71,6 @@ func _on_area_entered(area: Area2D) -> void:
 
 
 func _on_game_over() -> void:
-	# Troca para a pose de derrota assim que as vidas acabam
-	# (isso roda antes da árvore pausar, então o quadro fica visível congelado).
 	is_dead = true
 	bin_sprite.visible = false
 	sprite.play("dead")
