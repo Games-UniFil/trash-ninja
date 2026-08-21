@@ -11,7 +11,6 @@ extends Area2D
 	preload("res://sprites/latas.png"),
 ]
 
-# Sprites possíveis para lixo orgânico (mesma lógica acima).
 @export var organico_textures: Array[Texture2D] = [
 	preload("res://sprites/resto_comida.png"),
 	preload("res://sprites/resto_comida2.png"),
