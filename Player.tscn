@@ -1,0 +1,57 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://Player.gd" id="1"]
+[ext_resource type="Texture2D" path="res://sprites/ninja_walk_1.png" id="2"]
+[ext_resource type="Texture2D" path="res://sprites/ninja_walk_2.png" id="3"]
+[ext_resource type="Texture2D" path="res://sprites/ninja_death.png" id="4"]
+[ext_resource type="Texture2D" path="res://sprites/bin_reciclavel.png" id="5"]
+[ext_resource type="Texture2D" path="res://sprites/bin_organico.png" id="6"]
+
+[sub_resource type="RectangleShape2D" id="1"]
+size = Vector2(60, 70)
+
+[sub_resource type="SpriteFrames" id="2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4")
+}],
+"loop": false,
+"name": &"dead",
+"speed": 5.0
+}]
+
+[node name="Player" type="Area2D"]
+script = ExtResource("1")
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(0.2, 0.2)
+sprite_frames = SubResource("2")
+animation = &"walk"
+autoplay = "walk"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("1")
+
+[node name="BinSprite" type="Sprite2D" parent="."]
+position = Vector2(42, 0)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("5")
+
+[node name="BinLabel" type="Label" parent="."]
+offset_left = -40.0
+offset_top = -55.0
+offset_right = 120.0
+offset_bottom = -30.0
+text = "Lixeira: Reciclavel"
