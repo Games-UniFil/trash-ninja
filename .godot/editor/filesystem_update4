@@ -1,9 +1,0 @@
-res://GameManager.gd
-res://HUD.gd
-res://Player.gd
-res://Spawner.gd
-res://TrashItem.gd
-res://TrashItem.tscn
-res://MainMenu.gd
-res://Background.gd
-res://MainMenu.tscn

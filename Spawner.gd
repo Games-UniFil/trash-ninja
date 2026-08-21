@@ -1,10 +1,8 @@
 extends Node2D
-## Spawna itens de lixo em intervalos aleatórios, em pistas aleatórias,
-## com tipo (reciclável/orgânico) aleatório. A dificuldade aumenta com o tempo.
 
 @export var lane_positions: Array[float] = [150.0, 300.0, 450.0]
-@export var trash_scene: PackedScene  # arraste o TrashItem.tscn aqui no editor
-@export var spawn_x: float = 900.0
+@export var trash_scene: PackedScene
+@export var spawn_margin: float = 100.0
 
 @export var min_spawn_time: float = 0.6
 @export var max_spawn_time: float = 1.5
@@ -44,6 +42,7 @@ func _spawn_trash() -> void:
 
 	var trash = trash_scene.instantiate()
 	var lane_index = randi() % lane_positions.size()
+	var spawn_x: float = get_viewport_rect().size.x + spawn_margin
 
 	trash.position = Vector2(spawn_x, lane_positions[lane_index])
 	trash.trash_type = "reciclavel" if randi() % 2 == 0 else "organico"
