@@ -1,6 +1,5 @@
 extends Area2D
 
-# Posições Y das 3 pistas (ajuste conforme o tamanho da sua tela)
 @export var lane_positions: Array[float] = [150.0, 300.0, 450.0]
 @export var lane_change_speed: float = 12.0
 
@@ -10,7 +9,7 @@ var is_dead: bool = false
 
 @onready var sprite: AnimatedSprite2D = $Sprite2D
 @onready var bin_sprite: Sprite2D = $BinSprite
-@onready var bin_label: Label = get_node_or_null("BinLabel")  # opcional
+@onready var bin_label: Label = get_node_or_null("BinLabel")
 
 @export var bin_texture_reciclavel: Texture2D = preload("res://sprites/bin_reciclavel.png")
 @export var bin_texture_organico: Texture2D = preload("res://sprites/bin_organico.png")
@@ -21,7 +20,7 @@ func _ready() -> void:
 	area_entered.connect(_on_area_entered)
 	GameManager.game_over.connect(_on_game_over)
 	_update_bin_visual()
-	sprite.play("walk")  # começa o loop de animação de correr
+	sprite.play("walk")
 
 
 func _process(delta: float) -> void:
