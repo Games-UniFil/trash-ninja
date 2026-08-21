@@ -4,7 +4,7 @@ extends Area2D
 @export var lane_change_speed: float = 12.0
 
 var current_lane: int = 1
-var current_bin_type: String = "reciclavel"  # "reciclavel" ou "organico"
+var current_bin_type: String = "reciclavel"
 var is_dead: bool = false
 
 @onready var sprite: AnimatedSprite2D = $Sprite2D
@@ -28,7 +28,6 @@ func _process(delta: float) -> void:
 		return
 	_handle_lane_input()
 	_handle_bin_toggle()
-	# Movimento suave entre as pistas
 	position.y = lerp(position.y, lane_positions[current_lane], lane_change_speed * delta)
 
 
