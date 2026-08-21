@@ -1,6 +1,4 @@
 extends Node2D
-## Spawna itens de lixo em intervalos aleatórios, em pistas aleatórias,
-## com tipo (reciclável/orgânico) aleatório. A dificuldade aumenta com o tempo.
 
 @export var lane_positions: Array[float] = [150.0, 300.0, 450.0]
 @export var trash_scene: PackedScene  # arraste o TrashItem.tscn aqui no editor
