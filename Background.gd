@@ -1,15 +1,12 @@
 extends Sprite2D
-## Troca o background do jogo progressivamente conforme a pontuação sobe.
-## A cada X pontos (points_per_stage), avança para a próxima imagem,
-## que vai ficando mais colorida/viva.
 
 @export var points_per_stage: int = 250
 
 @export var stage_textures: Array[Texture2D] = [
-	preload("res://sprites/background.png"),   # parte 1: preto e branco (noturno)
-	preload("res://sprites/bg_part2.png"),     # parte 2
-	preload("res://sprites/bg_part3.png"),     # parte 3
-	preload("res://sprites/bg_final.png"),     # parte 4: totalmente colorida
+	preload("res://sprites/background.png"),
+	preload("res://sprites/bg_part2.png"),
+	preload("res://sprites/bg_part3.png"),
+	preload("res://sprites/bg_final.png"),
 ]
 
 var current_stage: int = -1
