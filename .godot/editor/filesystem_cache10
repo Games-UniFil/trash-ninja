@@ -1,12 +1,15 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1787356175
+::res://::1787356310
 Background.gd::GDScript::2890126930704273914::1787356091::0::1::::<>Sprite2D<><>0<>0<><>::
 bin_organico.svg::CompressedTexture2D::965731754579609641::1786767095::1786764656::1::::<><><>0<>0<>cf32d695ff2305b699a938e1e62256e9<>res://.godot/imported/bin_organico.svg-aa508a666c138a11d2d3aadf1b128e14.ctex::
 bin_reciclavel.svg::CompressedTexture2D::7465340478396543220::1786767095::1786764656::1::::<><><>0<>0<>10f6e39c2c4a55e6b4062b5843e9b886<>res://.godot/imported/bin_reciclavel.svg-c29bbd79db00ea82f04b61159d1514c8.ctex::
-export_presets.cfg::TextFile::-1::1787355512::0::1::::<><><>0<>0<><>::
+export_presets.cfg::TextFile::-1::1787356310::0::1::::<><><>0<>0<><>::
 GameManager.gd::GDScript::7631261814241928902::1787356091::0::1::::<>Node<><>0<>0<><>::
 HUD.gd::GDScript::1124963299977839975::1787356091::0::1::::<>CanvasLayer<><>0<>0<><>::
 icon.svg::CompressedTexture2D::3274251338619330750::1786767095::1786763555::1::::<><><>0<>0<>0bd292a08cfff12643cd18cf173fe4e7<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+index.apple-touch-icon.png::CompressedTexture2D::4346685841862796573::1787356309::1787356319::1::::<><><>0<>0<>644bc529ce0c2895ad5a882d8e9ad9d7<>res://.godot/imported/index.apple-touch-icon.png-8085a11cc297d91deb55511843765958.ctex::
+index.icon.png::CompressedTexture2D::5165123849692941176::1787356309::1787356319::1::::<><><>0<>0<>3c109b5da7a1741d4b20d6fee89f5316<>res://.godot/imported/index.icon.png-5665fad188e88d1e882500a4376bfe02.ctex::
+index.png::CompressedTexture2D::5043017604931616242::1787356309::1787356320::1::::<><><>0<>0<>fd9913d38632ae06a124a7dcedf79a77<>res://.godot/imported/index.png-5122033cac747157decad52589e2295c.ctex::
 Main.tscn::PackedScene::6902622478037751173::1787356091::0::1::::<><><>0<>0<><>::uid://dapvwj2pk6lpj::::res://Player.tscn<>res://TrashItem.tscn<>uid://btkkn5ecvdk8u::::res://Spawner.gd<>uid://qa68mi0pdml0::::res://HUD.gd<>uid://bhf876l5vop1k::::res://Background.gd
 MainMenu.gd::GDScript::2435844750052126803::1787356091::0::1::::<>Control<><>0<>0<><>::
 MainMenu.tscn::PackedScene::4721681461799827690::1787356091::0::1::::<><><>0<>0<><>::uid://bax7aijdpsvc2::::res://MainMenu.gd<>uid://vxhy03ino3w6::::res://sprites/background.png
