@@ -1,10 +1,10 @@
-# Ninja Runner Reciclagem
+# Trash Ninja
 
 Este projeto é um **projeto de extensão**, desenvolvido com o objetivo de levar educação ambiental sobre reciclagem e descarte correto de resíduos de forma leve, lúdica e acessível, por meio de um jogo digital.
 
 ## Sobre o jogo
 
-**Ninja Runner Reciclagem** é um jogo de navegador estilo *runner*, no qual o jogador controla um ninja que precisa separar corretamente os resíduos que aparecem em sua frente, alternando entre lixeira **reciclável** e lixeira **orgânica** conforme o tipo de lixo que se aproxima.
+**Trash Ninja** é um jogo de navegador estilo *runner*, no qual o jogador controla um ninja que precisa separar corretamente os resíduos que aparecem em sua frente, alternando entre lixeira **reciclável** e lixeira **orgânica** conforme o tipo de lixo que se aproxima.
 
 A proposta é simples e direta: transformar a lógica da coleta seletiva em um desafio de reflexo e atenção, reforçando de forma prática o conceito de separação correta do lixo.
 
@@ -32,7 +32,7 @@ Mais do que entreter, o jogo busca:
 
 ## Jogue agora
 
-O jogo pode ser acessado diretamente pelo navegador, sem necessidade de instalação. (LINK DO JOGO APÓS FINALIZAR).
+O jogo pode ser acessado diretamente pelo navegador, sem necessidade de instalação. https://eduardobitto.github.io/TrashNinja/.
 
 ## Sobre o projeto de extensão
 
